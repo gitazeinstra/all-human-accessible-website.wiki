@@ -1,58 +1,26 @@
-# Het begin
+# Responsive
+Mijn vorige versie was niet responsive. Dit kwam omdat ik eerst voor desktop had gebouwd. Dit wilde ik anders doen. Ik ben nu begonnen met eerst voor mobile bouwen.
 
-Ik ben begonnen met de structuur van mijn index.html bestand. 
+# Navbar
+Dit is het begin van de navbar
 
-```<body>
-  <!-- navbar -->
-  <header>
-    <!-- logo -->
-    <a>
-      <img alt="" src="">
-    </a>
+https://github.com/gitazeinstra/all-human-accessible-website/assets/40466580/b0be8d82-1e8e-4f4e-846c-8c912271178f
 
-    <!-- menu -->
-    <nav>
+![image](https://github.com/gitazeinstra/all-human-accessible-website/assets/40466580/61e6f36b-4f97-424f-ba1e-25e978689b1a)
 
-    </nav>
-  </header>
+Ik heb inspiratie uit deze twee navbar´s gehaald:
 
-  <!-- landing page -->
-  <section id="home">
+* https://codepen.io/gitaze/pen/abXppVQ
+* https://github.com/bedimcode/responsive-dropdown-menu-2
 
-  </section>
 
-  <!-- "project" page -->
-  <section id="project">
 
-  </section>
 
-  <!-- "waarom" page -->
-  <section id="waarom">
 
-  </section>
 
-  <!-- "app" page -->
-  <section id="app">
 
-  </section>
 
-  <!-- "ervaringen" page -->
-  <section id="ervaringen">
 
-  </section>
 
-  <!-- "over" page -->
-  <section id="over">
 
-  </section>
-
-  <!-- contact page -->
-  <section id="contact">
-
-  </section>
-
-  <footer>
-
-  </footer>
-</body>```
 
